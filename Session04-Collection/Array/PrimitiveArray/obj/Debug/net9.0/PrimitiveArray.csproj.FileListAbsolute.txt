@@ -1,0 +1,14 @@
+D:\23c#\b3w\Session04-Collection\Array\PrimitiveArray\bin\Debug\net9.0\PrimitiveArray.exe
+D:\23c#\b3w\Session04-Collection\Array\PrimitiveArray\bin\Debug\net9.0\PrimitiveArray.deps.json
+D:\23c#\b3w\Session04-Collection\Array\PrimitiveArray\bin\Debug\net9.0\PrimitiveArray.runtimeconfig.json
+D:\23c#\b3w\Session04-Collection\Array\PrimitiveArray\bin\Debug\net9.0\PrimitiveArray.dll
+D:\23c#\b3w\Session04-Collection\Array\PrimitiveArray\bin\Debug\net9.0\PrimitiveArray.pdb
+D:\23c#\b3w\Session04-Collection\Array\PrimitiveArray\obj\Debug\net9.0\PrimitiveArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\23c#\b3w\Session04-Collection\Array\PrimitiveArray\obj\Debug\net9.0\PrimitiveArray.AssemblyInfoInputs.cache
+D:\23c#\b3w\Session04-Collection\Array\PrimitiveArray\obj\Debug\net9.0\PrimitiveArray.AssemblyInfo.cs
+D:\23c#\b3w\Session04-Collection\Array\PrimitiveArray\obj\Debug\net9.0\PrimitiveArray.csproj.CoreCompileInputs.cache
+D:\23c#\b3w\Session04-Collection\Array\PrimitiveArray\obj\Debug\net9.0\PrimitiveArray.dll
+D:\23c#\b3w\Session04-Collection\Array\PrimitiveArray\obj\Debug\net9.0\refint\PrimitiveArray.dll
+D:\23c#\b3w\Session04-Collection\Array\PrimitiveArray\obj\Debug\net9.0\PrimitiveArray.pdb
+D:\23c#\b3w\Session04-Collection\Array\PrimitiveArray\obj\Debug\net9.0\PrimitiveArray.genruntimeconfig.cache
+D:\23c#\b3w\Session04-Collection\Array\PrimitiveArray\obj\Debug\net9.0\ref\PrimitiveArray.dll

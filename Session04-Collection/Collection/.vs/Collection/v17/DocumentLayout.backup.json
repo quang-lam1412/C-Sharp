@@ -1,0 +1,99 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\23c#\\b3w\\Session04-Collection\\Collection\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0465EDA6-4BEE-472A-AF87-120B18967A54}|BasicList1\\BasicList1.csproj|d:\\23c#\\b3w\\session04-collection\\collection\\basiclist1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0465EDA6-4BEE-472A-AF87-120B18967A54}|BasicList1\\BasicList1.csproj|solutionrelative:basiclist1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA18494E-BACC-4788-9D50-394EBE3D943B}|BasicList\\BasicArrayList.csproj|d:\\23c#\\b3w\\session04-collection\\collection\\basiclist\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA18494E-BACC-4788-9D50-394EBE3D943B}|BasicList\\BasicArrayList.csproj|solutionrelative:basiclist\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA18494E-BACC-4788-9D50-394EBE3D943B}|BasicList\\BasicList.csproj|d:\\23c#\\b3w\\session04-collection\\collection\\basiclist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA18494E-BACC-4788-9D50-394EBE3D943B}|BasicList\\BasicList.csproj|solutionrelative:basiclist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session04-Collection\\Collection\\BasicList1\\Program.cs",
+              "RelativeDocumentMoniker": "BasicList1\\Program.cs",
+              "ToolTip": "D:\\23c#\\b3w\\Session04-Collection\\Collection\\BasicList1\\Program.cs",
+              "RelativeToolTip": "BasicList1\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:13:29.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session04-Collection\\Collection\\BasicList\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "BasicList\\Entities\\Student.cs",
+              "ToolTip": "D:\\23c#\\b3w\\Session04-Collection\\Collection\\BasicList\\Entities\\Student.cs",
+              "RelativeToolTip": "BasicList\\Entities\\Student.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:56:50.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session04-Collection\\Collection\\BasicList\\Program.cs",
+              "RelativeDocumentMoniker": "BasicList\\Program.cs",
+              "ToolTip": "D:\\23c#\\b3w\\Session04-Collection\\Collection\\BasicList\\Program.cs",
+              "RelativeToolTip": "BasicList\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwB8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:55:44.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

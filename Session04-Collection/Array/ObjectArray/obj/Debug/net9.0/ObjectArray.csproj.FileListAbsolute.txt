@@ -1,0 +1,14 @@
+D:\23c#\b3w\Session04-Collection\Array\ObjectArray\bin\Debug\net9.0\ObjectArray.exe
+D:\23c#\b3w\Session04-Collection\Array\ObjectArray\bin\Debug\net9.0\ObjectArray.deps.json
+D:\23c#\b3w\Session04-Collection\Array\ObjectArray\bin\Debug\net9.0\ObjectArray.runtimeconfig.json
+D:\23c#\b3w\Session04-Collection\Array\ObjectArray\bin\Debug\net9.0\ObjectArray.dll
+D:\23c#\b3w\Session04-Collection\Array\ObjectArray\bin\Debug\net9.0\ObjectArray.pdb
+D:\23c#\b3w\Session04-Collection\Array\ObjectArray\obj\Debug\net9.0\ObjectArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\23c#\b3w\Session04-Collection\Array\ObjectArray\obj\Debug\net9.0\ObjectArray.AssemblyInfoInputs.cache
+D:\23c#\b3w\Session04-Collection\Array\ObjectArray\obj\Debug\net9.0\ObjectArray.AssemblyInfo.cs
+D:\23c#\b3w\Session04-Collection\Array\ObjectArray\obj\Debug\net9.0\ObjectArray.csproj.CoreCompileInputs.cache
+D:\23c#\b3w\Session04-Collection\Array\ObjectArray\obj\Debug\net9.0\ObjectArray.dll
+D:\23c#\b3w\Session04-Collection\Array\ObjectArray\obj\Debug\net9.0\refint\ObjectArray.dll
+D:\23c#\b3w\Session04-Collection\Array\ObjectArray\obj\Debug\net9.0\ObjectArray.pdb
+D:\23c#\b3w\Session04-Collection\Array\ObjectArray\obj\Debug\net9.0\ObjectArray.genruntimeconfig.cache
+D:\23c#\b3w\Session04-Collection\Array\ObjectArray\obj\Debug\net9.0\ref\ObjectArray.dll

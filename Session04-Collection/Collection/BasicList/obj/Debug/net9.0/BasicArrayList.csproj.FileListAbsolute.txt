@@ -1,0 +1,14 @@
+D:\23c#\b3w\Session04-Collection\Collection\BasicList\bin\Debug\net9.0\BasicArrayList.exe
+D:\23c#\b3w\Session04-Collection\Collection\BasicList\bin\Debug\net9.0\BasicArrayList.deps.json
+D:\23c#\b3w\Session04-Collection\Collection\BasicList\bin\Debug\net9.0\BasicArrayList.runtimeconfig.json
+D:\23c#\b3w\Session04-Collection\Collection\BasicList\bin\Debug\net9.0\BasicArrayList.dll
+D:\23c#\b3w\Session04-Collection\Collection\BasicList\bin\Debug\net9.0\BasicArrayList.pdb
+D:\23c#\b3w\Session04-Collection\Collection\BasicList\obj\Debug\net9.0\BasicArrayList.GeneratedMSBuildEditorConfig.editorconfig
+D:\23c#\b3w\Session04-Collection\Collection\BasicList\obj\Debug\net9.0\BasicArrayList.AssemblyInfoInputs.cache
+D:\23c#\b3w\Session04-Collection\Collection\BasicList\obj\Debug\net9.0\BasicArrayList.AssemblyInfo.cs
+D:\23c#\b3w\Session04-Collection\Collection\BasicList\obj\Debug\net9.0\BasicArrayList.csproj.CoreCompileInputs.cache
+D:\23c#\b3w\Session04-Collection\Collection\BasicList\obj\Debug\net9.0\BasicArrayList.dll
+D:\23c#\b3w\Session04-Collection\Collection\BasicList\obj\Debug\net9.0\refint\BasicArrayList.dll
+D:\23c#\b3w\Session04-Collection\Collection\BasicList\obj\Debug\net9.0\BasicArrayList.pdb
+D:\23c#\b3w\Session04-Collection\Collection\BasicList\obj\Debug\net9.0\BasicArrayList.genruntimeconfig.cache
+D:\23c#\b3w\Session04-Collection\Collection\BasicList\obj\Debug\net9.0\ref\BasicArrayList.dll
