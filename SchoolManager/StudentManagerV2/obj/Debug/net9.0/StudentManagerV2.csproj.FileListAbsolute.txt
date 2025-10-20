@@ -1,0 +1,14 @@
+D:\23c#\b3w\Session03-OOP\SchoolManager\StudentManagerV2\bin\Debug\net9.0\StudentManagerV2.exe
+D:\23c#\b3w\Session03-OOP\SchoolManager\StudentManagerV2\bin\Debug\net9.0\StudentManagerV2.deps.json
+D:\23c#\b3w\Session03-OOP\SchoolManager\StudentManagerV2\bin\Debug\net9.0\StudentManagerV2.runtimeconfig.json
+D:\23c#\b3w\Session03-OOP\SchoolManager\StudentManagerV2\bin\Debug\net9.0\StudentManagerV2.dll
+D:\23c#\b3w\Session03-OOP\SchoolManager\StudentManagerV2\bin\Debug\net9.0\StudentManagerV2.pdb
+D:\23c#\b3w\Session03-OOP\SchoolManager\StudentManagerV2\obj\Debug\net9.0\StudentManagerV2.GeneratedMSBuildEditorConfig.editorconfig
+D:\23c#\b3w\Session03-OOP\SchoolManager\StudentManagerV2\obj\Debug\net9.0\StudentManagerV2.AssemblyInfoInputs.cache
+D:\23c#\b3w\Session03-OOP\SchoolManager\StudentManagerV2\obj\Debug\net9.0\StudentManagerV2.AssemblyInfo.cs
+D:\23c#\b3w\Session03-OOP\SchoolManager\StudentManagerV2\obj\Debug\net9.0\StudentManagerV2.csproj.CoreCompileInputs.cache
+D:\23c#\b3w\Session03-OOP\SchoolManager\StudentManagerV2\obj\Debug\net9.0\StudentManagerV2.dll
+D:\23c#\b3w\Session03-OOP\SchoolManager\StudentManagerV2\obj\Debug\net9.0\refint\StudentManagerV2.dll
+D:\23c#\b3w\Session03-OOP\SchoolManager\StudentManagerV2\obj\Debug\net9.0\StudentManagerV2.pdb
+D:\23c#\b3w\Session03-OOP\SchoolManager\StudentManagerV2\obj\Debug\net9.0\StudentManagerV2.genruntimeconfig.cache
+D:\23c#\b3w\Session03-OOP\SchoolManager\StudentManagerV2\obj\Debug\net9.0\ref\StudentManagerV2.dll

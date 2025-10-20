@@ -1,0 +1,14 @@
+D:\23c#\b3w\Session03-OOP\ObjectInsideOut\ObjectManager\bin\Debug\net9.0\ObjectManager.exe
+D:\23c#\b3w\Session03-OOP\ObjectInsideOut\ObjectManager\bin\Debug\net9.0\ObjectManager.deps.json
+D:\23c#\b3w\Session03-OOP\ObjectInsideOut\ObjectManager\bin\Debug\net9.0\ObjectManager.runtimeconfig.json
+D:\23c#\b3w\Session03-OOP\ObjectInsideOut\ObjectManager\bin\Debug\net9.0\ObjectManager.dll
+D:\23c#\b3w\Session03-OOP\ObjectInsideOut\ObjectManager\bin\Debug\net9.0\ObjectManager.pdb
+D:\23c#\b3w\Session03-OOP\ObjectInsideOut\ObjectManager\obj\Debug\net9.0\ObjectManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\23c#\b3w\Session03-OOP\ObjectInsideOut\ObjectManager\obj\Debug\net9.0\ObjectManager.AssemblyInfoInputs.cache
+D:\23c#\b3w\Session03-OOP\ObjectInsideOut\ObjectManager\obj\Debug\net9.0\ObjectManager.AssemblyInfo.cs
+D:\23c#\b3w\Session03-OOP\ObjectInsideOut\ObjectManager\obj\Debug\net9.0\ObjectManager.csproj.CoreCompileInputs.cache
+D:\23c#\b3w\Session03-OOP\ObjectInsideOut\ObjectManager\obj\Debug\net9.0\ObjectManager.dll
+D:\23c#\b3w\Session03-OOP\ObjectInsideOut\ObjectManager\obj\Debug\net9.0\refint\ObjectManager.dll
+D:\23c#\b3w\Session03-OOP\ObjectInsideOut\ObjectManager\obj\Debug\net9.0\ObjectManager.pdb
+D:\23c#\b3w\Session03-OOP\ObjectInsideOut\ObjectManager\obj\Debug\net9.0\ObjectManager.genruntimeconfig.cache
+D:\23c#\b3w\Session03-OOP\ObjectInsideOut\ObjectManager\obj\Debug\net9.0\ref\ObjectManager.dll

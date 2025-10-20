@@ -1,0 +1,337 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3447F09F-1D50-4104-B31B-0C425AAED9C2}|StudentManagerV6\\StudentManagerV6.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanagerv6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3447F09F-1D50-4104-B31B-0C425AAED9C2}|StudentManagerV6\\StudentManagerV6.csproj|solutionrelative:studentmanagerv6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3447F09F-1D50-4104-B31B-0C425AAED9C2}|StudentManagerV6\\StudentManagerV6.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanagerv6\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3447F09F-1D50-4104-B31B-0C425AAED9C2}|StudentManagerV6\\StudentManagerV6.csproj|solutionrelative:studentmanagerv6\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3447F09F-1D50-4104-B31B-0C425AAED9C2}|StudentManagerV6\\StudentManagerV6.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanagerv6\\studentmanagerv6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3447F09F-1D50-4104-B31B-0C425AAED9C2}|StudentManagerV6\\StudentManagerV6.csproj|solutionrelative:studentmanagerv6\\studentmanagerv6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3FA984F-3E1A-421E-AFCD-B195BF77316B}|StudentManageV3\\StudentManagerV3.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanagev3\\studentmanagerv3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A3FA984F-3E1A-421E-AFCD-B195BF77316B}|StudentManageV3\\StudentManagerV3.csproj|solutionrelative:studentmanagev3\\studentmanagerv3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E32BEB88-7DFD-4E04-9A76-A0AB0EAD3CDD}|StudentManagerV5\\StudentManagerV5.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanagerv5\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E32BEB88-7DFD-4E04-9A76-A0AB0EAD3CDD}|StudentManagerV5\\StudentManagerV5.csproj|solutionrelative:studentmanagerv5\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E32BEB88-7DFD-4E04-9A76-A0AB0EAD3CDD}|StudentManagerV5\\StudentManagerV5.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanagerv5\\studentmanagerv5.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E32BEB88-7DFD-4E04-9A76-A0AB0EAD3CDD}|StudentManagerV5\\StudentManagerV5.csproj|solutionrelative:studentmanagerv5\\studentmanagerv5.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E32BEB88-7DFD-4E04-9A76-A0AB0EAD3CDD}|StudentManagerV5\\StudentManagerV5.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanagerv5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E32BEB88-7DFD-4E04-9A76-A0AB0EAD3CDD}|StudentManagerV5\\StudentManagerV5.csproj|solutionrelative:studentmanagerv5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB8855A3-64CE-4F0A-9041-72D64C893742}|StudentManagerV4\\StudentManagerV4.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanagerv4\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB8855A3-64CE-4F0A-9041-72D64C893742}|StudentManagerV4\\StudentManagerV4.csproj|solutionrelative:studentmanagerv4\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB8855A3-64CE-4F0A-9041-72D64C893742}|StudentManagerV4\\StudentManagerV4.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanagerv4\\studentmanagerv4.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AB8855A3-64CE-4F0A-9041-72D64C893742}|StudentManagerV4\\StudentManagerV4.csproj|solutionrelative:studentmanagerv4\\studentmanagerv4.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB8855A3-64CE-4F0A-9041-72D64C893742}|StudentManagerV4\\StudentManagerV4.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanagerv4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB8855A3-64CE-4F0A-9041-72D64C893742}|StudentManagerV4\\StudentManagerV4.csproj|solutionrelative:studentmanagerv4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3FA984F-3E1A-421E-AFCD-B195BF77316B}|StudentManageV3\\StudentManageV3.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanagev3\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3FA984F-3E1A-421E-AFCD-B195BF77316B}|StudentManageV3\\StudentManageV3.csproj|solutionrelative:studentmanagev3\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3FA984F-3E1A-421E-AFCD-B195BF77316B}|StudentManageV3\\StudentManageV3.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanagev3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3FA984F-3E1A-421E-AFCD-B195BF77316B}|StudentManageV3\\StudentManageV3.csproj|solutionrelative:studentmanagev3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBFD8CC-45DE-4D53-A517-84512F81B28F}|StudentManagerV2\\StudentManagerV2.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanagerv2\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBFD8CC-45DE-4D53-A517-84512F81B28F}|StudentManagerV2\\StudentManagerV2.csproj|solutionrelative:studentmanagerv2\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBFD8CC-45DE-4D53-A517-84512F81B28F}|StudentManagerV2\\StudentManagerV2.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanagerv2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBFD8CC-45DE-4D53-A517-84512F81B28F}|StudentManagerV2\\StudentManagerV2.csproj|solutionrelative:studentmanagerv2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBFD8CC-45DE-4D53-A517-84512F81B28F}|StudentManagerV2\\StudentManagerV2.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanagerv2\\studentmanagerv2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4BBFD8CC-45DE-4D53-A517-84512F81B28F}|StudentManagerV2\\StudentManagerV2.csproj|solutionrelative:studentmanagerv2\\studentmanagerv2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{732633FA-69A9-40F6-91ED-8B552422923A}|StudentManager\\StudentManager.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{732633FA-69A9-40F6-91ED-8B552422923A}|StudentManager\\StudentManager.csproj|solutionrelative:studentmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{732633FA-69A9-40F6-91ED-8B552422923A}|StudentManager\\StudentManager.csproj|d:\\23c#\\b3w\\session03-oop\\schoolmanager\\studentmanager\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{732633FA-69A9-40F6-91ED-8B552422923A}|StudentManager\\StudentManager.csproj|solutionrelative:studentmanager\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentManagerV5.csproj",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV5\\StudentManagerV5.csproj",
+              "RelativeDocumentMoniker": "StudentManagerV5\\StudentManagerV5.csproj",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV5\\StudentManagerV5.csproj",
+              "RelativeToolTip": "StudentManagerV5\\StudentManagerV5.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-15T12:01:30.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV6\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "StudentManagerV6\\Entities\\Student.cs",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV6\\Entities\\Student.cs",
+              "RelativeToolTip": "StudentManagerV6\\Entities\\Student.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAIA5wCEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T12:00:38.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentManagerV6.csproj",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV6\\StudentManagerV6.csproj",
+              "RelativeDocumentMoniker": "StudentManagerV6\\StudentManagerV6.csproj",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV6\\StudentManagerV6.csproj",
+              "RelativeToolTip": "StudentManagerV6\\StudentManagerV6.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-15T12:00:22.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV6\\Program.cs",
+              "RelativeDocumentMoniker": "StudentManagerV6\\Program.cs",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV6\\Program.cs",
+              "RelativeToolTip": "StudentManagerV6\\Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAYwCAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T12:00:16.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV5\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "StudentManagerV5\\Entities\\Student.cs",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV5\\Entities\\Student.cs",
+              "RelativeToolTip": "StudentManagerV5\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:52:01.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV5\\Program.cs",
+              "RelativeDocumentMoniker": "StudentManagerV5\\Program.cs",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV5\\Program.cs",
+              "RelativeToolTip": "StudentManagerV5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:51:40.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV4\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "StudentManagerV4\\Entities\\Student.cs",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV4\\Entities\\Student.cs",
+              "RelativeToolTip": "StudentManagerV4\\Entities\\Student.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAwwCcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:35:59.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentManageV3.csproj",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManageV3\\StudentManagerV3.csproj",
+              "RelativeDocumentMoniker": "StudentManageV3\\StudentManagerV3.csproj",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManageV3\\StudentManagerV3.csproj",
+              "RelativeToolTip": "StudentManageV3\\StudentManagerV3.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-15T11:25:04.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StudentManagerV4.csproj",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV4\\StudentManagerV4.csproj",
+              "RelativeDocumentMoniker": "StudentManagerV4\\StudentManagerV4.csproj",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV4\\StudentManagerV4.csproj",
+              "RelativeToolTip": "StudentManagerV4\\StudentManagerV4.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-15T11:35:38.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV4\\Program.cs",
+              "RelativeDocumentMoniker": "StudentManagerV4\\Program.cs",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV4\\Program.cs",
+              "RelativeToolTip": "StudentManagerV4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:35:19.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManageV3\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "StudentManageV3\\Entities\\Student.cs",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManageV3\\Entities\\Student.cs",
+              "RelativeToolTip": "StudentManageV3\\Entities\\Student.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAgwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:25:27.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManageV3\\Program.cs",
+              "RelativeDocumentMoniker": "StudentManageV3\\Program.cs",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManageV3\\Program.cs",
+              "RelativeToolTip": "StudentManageV3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:20:49.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV2\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "StudentManagerV2\\Entities\\Student.cs",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV2\\Entities\\Student.cs",
+              "RelativeToolTip": "StudentManagerV2\\Entities\\Student.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCEAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:48:46.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "StudentManagerV2.csproj",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV2\\StudentManagerV2.csproj",
+              "RelativeDocumentMoniker": "StudentManagerV2\\StudentManagerV2.csproj",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV2\\StudentManagerV2.csproj",
+              "RelativeToolTip": "StudentManagerV2\\StudentManagerV2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-15T09:47:20.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV2\\Program.cs",
+              "RelativeDocumentMoniker": "StudentManagerV2\\Program.cs",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManagerV2\\Program.cs",
+              "RelativeToolTip": "StudentManagerV2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:46:57.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManager\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "StudentManager\\Entities\\Student.cs",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManager\\Entities\\Student.cs",
+              "RelativeToolTip": "StudentManager\\Entities\\Student.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAswD4AAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T09:34:17.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManager\\Program.cs",
+              "RelativeDocumentMoniker": "StudentManager\\Program.cs",
+              "ToolTip": "D:\\23c#\\b3w\\Session03-OOP\\SchoolManager\\StudentManager\\Program.cs",
+              "RelativeToolTip": "StudentManager\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwBQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T07:56:00.994Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
